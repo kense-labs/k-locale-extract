@@ -11,5 +11,8 @@ fn main() {
 
     let none = locale_extract::extract_keys("let x = 1;");
     assert(none.ok && none.key_count == 0);
+    assert(locale_extract::extract_diagnostic(0) == "ok");
+    assert(locale_extract::extract_diagnostic(1) == "unterminated_translation_literal");
+    assert(locale_extract::extract_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
