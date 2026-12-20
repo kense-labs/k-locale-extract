@@ -1,7 +1,7 @@
 namespace locale_extract;
 
 import std;
-import .internal.core;
+import .internal.locale_extract_core;
 
 struct ExtractResult {
     ok:              bool = false,
@@ -21,7 +21,7 @@ fn extract_keys(src: const u8[:]) -> ExtractResult {
     var bytes: i64 = 0;
     var i:     i64 = 0;
     while i < src.len {
-        if core::is_t_call(src, i) {
+        if locale_extract_core::is_t_call(src, i) {
             var j = i + 3;
             while j < src.len && src[j] != 34 {
                 j += 1;

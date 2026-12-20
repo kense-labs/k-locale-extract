@@ -2,7 +2,7 @@
   "scope": "源码可翻译字符串提取器，扫描 `t(\"...\")` 调用字面量并统计有效消息键数量与检测未闭合引号。",
   "domain": "含零个/多个 `t(\"...\")` 与未闭合引号的源码片段共 24 组提取验证。",
   "mutant": [
-    "    if core::is_t_call(src, i) {",
+    "    if locale_extract_core::is_t_call(src, i) {",
     "    if false {"
   ]
 }
