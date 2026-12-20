@@ -1,6 +1,6 @@
 # k-locale-extract
 
-K1320 · 可翻译字符串提取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1320 · 可翻译字符串提取 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 源码可翻译字符串提取器，扫描 `t("...")` 调用字面量并统计有效消息键数量与检测未闭合引号。
 
@@ -11,7 +11,7 @@ K1320 · 可翻译字符串提取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE)
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import locale_extract;`：
 
 ```sh
-k add kense-labs/k-locale-extract --version "^0.1.0"
+k add kense-labs/k-locale-extract --version "^0.1.1"
 k lock
 k audit
 ```
